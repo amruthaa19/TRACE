@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TRACE – Survivor Safety and Support Platform
 
-## Getting Started
+TRACE is a survivor-focused safety platform designed to help individuals identify, assess, and respond to potentially harmful situations. It provides tools for threat assessment, emergency SOS alerts, secure evidence storage, and administrative monitoring.
 
-First, run the development server:
+## Project Overview
+
+TRACE aims to provide a secure and supportive digital environment for individuals experiencing different forms of abuse, harassment, stalking, threats, and other unsafe situations.
+
+The platform combines intelligent threat assessment with safety-focused features to help users understand potential risks and access appropriate support.
+
+## Key Features
+
+### 1. Intelligent Threat Assessment
+- Contextual keyword-based abuse detection.
+- Session-aware threat analysis.
+- Identification of different abuse categories.
+- Risk-level indicators and badges.
+
+### 2. Abuse Detection Categories
+- Bullying
+- Domestic Violence
+- Cyber Abuse
+- Workplace Harassment
+- Emotional and Financial Abuse
+- Stalking
+- Threats and Blackmail
+
+### 3. SOS Emergency Support
+- SOS alert functionality.
+- Emergency safety guidance.
+- Support-oriented response templates.
+
+### 4. LockVault
+- Secure evidence storage concept.
+- Protection of sensitive user information.
+- Organized evidence management.
+
+### 5. Admin Monitoring
+- Administrative monitoring interface.
+- Platform activity oversight.
+- Centralized management capabilities.
+
+## Technology Stack
+
+- Frontend: Next.js
+- Programming Language: TypeScript
+- Backend: Next.js API Routes
+- Styling: Project-specific frontend styling
+- Database and Services: Firebase / Supabase integrations
+- Security: Cryptographic utilities
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/amruthaa19/TRACE.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd TRACE
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the project root and configure the environment variables required by your Firebase and Supabase integrations.
+
+Do not upload API keys, passwords, or private credentials to GitHub.
+
+### 5. Start the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 6. Open the Application
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+TRACE/
+│
+├── app/
+│   ├── api/
+│   └── ...
+│
+├── components/
+├── lib/
+├── public/
+├── .env.local
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Objective
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The primary objective of TRACE is to develop a technology-driven safety platform that helps individuals recognize potentially harmful situations, assess threats, preserve important evidence, and access emergency support.
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Amrutha Sriram
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
